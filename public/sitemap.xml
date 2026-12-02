@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://bridgeandbuild.eu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bridgeandbuild.eu/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bridgeandbuild.eu/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://bridgeandbuild.eu/?lang=uk"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bridgeandbuild.eu/"/>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://bridgeandbuild.eu/impressum</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bridgeandbuild.eu/impressum"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bridgeandbuild.eu/impressum?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://bridgeandbuild.eu/impressum?lang=uk"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bridgeandbuild.eu/impressum"/>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://bridgeandbuild.eu/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bridgeandbuild.eu/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bridgeandbuild.eu/privacy?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://bridgeandbuild.eu/privacy?lang=uk"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bridgeandbuild.eu/privacy"/>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://bridgeandbuild.eu/disclaimer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bridgeandbuild.eu/disclaimer"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bridgeandbuild.eu/disclaimer?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://bridgeandbuild.eu/disclaimer?lang=uk"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bridgeandbuild.eu/disclaimer"/>
+    <priority>0.3</priority>
+  </url>
+</urlset>

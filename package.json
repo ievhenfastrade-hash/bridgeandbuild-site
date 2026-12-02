@@ -1,0 +1,10 @@
+{
+  "name": "bridgeandbuild",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bridge & Build landing page (static HTML, CSS, vanilla JS)",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "serve": "npx --yes serve public"
+  }
+}

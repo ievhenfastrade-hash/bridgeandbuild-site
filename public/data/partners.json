@@ -1,0 +1,25 @@
+{
+  "_readme": [
+    "Partner list for the Partners section on the main page.",
+    "To add a partner: copy one object in 'partners', change the values, upload the site again.",
+    "live: false hides the Website button and shows 'Website coming soon'. live: true shows the link (UTM tags are added automatically).",
+    "Empty texts are simply not shown. Never add partner phone numbers, e-mails or messengers here.",
+    "logoOnLight = logo for the light card background, logoOnDark = for dark backgrounds, logoSquare = for social media / OG."
+  ],
+  "partners": [
+    {
+      "slug": "bidlegals",
+      "name": "BidLegals",
+      "url": "https://bidlegals.com",
+      "live": false,
+      "logoOnLight": "img/partners/bidlegals-logo-dark.png",
+      "logoOnDark": "img/partners/bidlegals-logo-white.png",
+      "logoSquare": "img/partners/bidlegals-logo-square.png",
+      "logoWidth": 400,
+      "logoHeight": 272,
+      "role": { "en": "", "de": "", "uk": "", "_todo": "TODO: role badge text from Ievhen" },
+      "region": { "en": "", "de": "", "uk": "", "_todo": "TODO: region text from Ievhen" },
+      "description": { "en": "", "de": "", "uk": "", "_todo": "TODO: description from Ievhen" }
+    }
+  ]
+}

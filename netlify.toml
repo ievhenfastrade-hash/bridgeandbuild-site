@@ -1,0 +1,63 @@
+# Bridge & Build — Netlify configuration
+# Deployable as-is: public/ already contains the built HTML.
+# The build command only regenerates public/*.html from src/ (no dependencies).
+
+[build]
+  publish = "public"
+  command = "node tools/build.mjs"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# --- Domain redirects (active once the domains are connected) ---
+[[redirects]]
+  from = "https://bridgeandbuild.ch/*"
+  to = "https://bridgeandbuild.eu/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.bridgeandbuild.ch/*"
+  to = "https://bridgeandbuild.eu/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.bridgeandbuild.eu/*"
+  to = "https://bridgeandbuild.eu/:splat"
+  status = 301
+  force = true
+
+# Clean URLs: Netlify serves /impressum from impressum.html automatically.
+# TODO future: /insights/*, /projects/* (gated data room), /login, /partners, /events
+
+# --- Security headers ---
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Strict-Transport-Security = "max-age=63072000; includeSubDomains; preload"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=()"
+    Cross-Origin-Opener-Policy = "same-origin"
+    # images.unsplash.com is allowed for the hotlinked stock photos (remove once they are self-hosted).
+    # Google Tag Manager hosts are allowed for the consent-gated analytics.
+    # If you add tags that load other hosts, extend this policy.
+    Content-Security-Policy = "default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://images.unsplash.com https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src https://www.googletagmanager.com; form-action 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'"
+
+# --- Caching ---
+[[headers]]
+  for = "/assets/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/i18n/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"

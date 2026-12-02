@@ -1,0 +1,26 @@
+<header class="site-header" data-header>
+  <div class="wrap header-row">
+    <a class="logo" href="{{home}}#top" aria-label="{{t:a11y.home}}" data-i18n-attr="aria-label:a11y.home"><img src="assets/brand/logo-horizontal-dark.svg" width="313" height="72" alt="Bridge &amp; Build"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-btn>
+      <!-- @icon menu --><span class="sr-only" data-i18n="a11y.menu"></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main" data-nav>
+      <ul class="nav-list">
+        <li><a href="{{home}}#focus" data-i18n="nav.focus"></a></li>
+        <li><a href="{{home}}#approach" data-i18n="nav.approach"></a></li>
+        <li><a href="{{home}}#projects" data-i18n="nav.projects"></a></li>
+        <li><a href="{{home}}#partners" data-i18n="nav.partners"></a></li>
+        <li><a href="{{home}}#about" data-i18n="nav.about"></a></li>
+        <li><a href="{{home}}#contact" data-i18n="nav.contact"></a></li>
+      </ul>
+      <div class="lang" role="group" aria-label="{{t:a11y.lang}}" data-i18n-attr="aria-label:a11y.lang">
+        <button type="button" data-lang="en" aria-pressed="true" lang="en" title="English">EN</button>
+        <button type="button" data-lang="de" aria-pressed="false" lang="de" title="Deutsch">DE</button>
+        <button type="button" data-lang="uk" aria-pressed="false" lang="uk" title="Українська">UA</button>
+        <!-- TODO i18n: add RU / PL buttons here once i18n/ru.json / pl.json exist -->
+      </div>
+      <!-- TODO future: investor login link -->
+      <a class="btn btn-primary btn-small" href="{{home}}#contact" data-open-tab="investor" data-i18n="nav.cta"></a>
+    </nav>
+  </div>
+</header>

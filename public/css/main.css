@@ -384,3 +384,8 @@ html.i18n-pending body{opacity:0}
   .nav-list a{font-size:.8125rem}
   .site-nav .btn{font-size:.875rem;padding-inline:.7rem}
 }
+
+/* ZurichStay note under the approach steps */
+.stay-note{grid-column:2/-1;margin-top:-1.5rem;padding:1rem 1.25rem;border-left:3px solid currentColor;background:rgba(0,0,0,.035);border-radius:.5rem;color:var(--muted);max-width:60ch}
+.stay-note strong{color:inherit;font-weight:700}
+@media (max-width:59.99rem){.stay-note{grid-column:auto}}

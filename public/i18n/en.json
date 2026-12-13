@@ -2,7 +2,7 @@
   "meta": {
     "index": {
       "title": "Bridge & Build | Private capital for Ukraine's rebuild",
-      "description": "Bridge & Build connects private investors with vetted Ukrainian developers, construction and energy companies. Offices in Zurich and Copenhagen, team on the ground in Ukraine."
+      "description": "Bridge & Build connects private investors with vetted Ukrainian developers, construction and energy companies. Based in the Zurich area, with a partner office in Copenhagen and partners on the ground in Ukraine."
     },
     "impressum": {
       "title": "Impressum | Bridge & Build",
@@ -38,10 +38,10 @@
     "cta1": "Request project materials",
     "cta2": "Submit a project",
     "cta2note": "for Ukrainian partners",
-    "trust1": "Offices in Zurich & Copenhagen",
+    "trust1": "Zurich area · partner office in Copenhagen",
     "trust2": "Team on the ground in Ukraine",
     "trust3": "DE / EN / UA / RU",
-    "graphicAlt": "Diagram: offices in Zurich and Copenhagen connected with partners in Lviv and Kyiv"
+    "graphicAlt": "Diagram: Zurich and Copenhagen connected with partners in Lviv and Kyiv"
   },
   "map": {
     "title": "Map of Ukraine with the Lviv, Ternopil, Ivano-Frankivsk and Chernivtsi regions highlighted and Kyiv marked as partner network",

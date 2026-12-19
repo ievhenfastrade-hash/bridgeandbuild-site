@@ -11,7 +11,7 @@
       "slug": "bidlegals",
       "name": "BidLegals",
       "url": "https://bidlegals.com",
-      "live": false,
+      "live": true,
       "logoOnLight": "img/partners/bidlegals-logo-dark.png",
       "logoOnDark": "img/partners/bidlegals-logo-white.png",
       "logoSquare": "img/partners/bidlegals-logo-square.png",

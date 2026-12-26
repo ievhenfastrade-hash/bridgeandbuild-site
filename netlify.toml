@@ -9,6 +9,13 @@
 [build.environment]
   NODE_VERSION = "22"
 
+# --- Redesign preview ---
+# Deploy Previews (pull requests) show the new design from preview/ so that it can be reviewed
+# before it replaces the live pages. Production still builds and publishes public/.
+[context.deploy-preview]
+  publish = "preview"
+  command = "echo 'redesign preview: static files, no build'"
+
 # --- Domain redirects (active once the domains are connected) ---
 [[redirects]]
   from = "https://bridgeandbuild.ch/*"
@@ -47,6 +54,11 @@
     Content-Security-Policy = "default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://images.unsplash.com https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src https://www.googletagmanager.com; form-action 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'"
 
 # --- Caching ---
+[[headers]]
+  for = "/frames/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
 [[headers]]
   for = "/assets/fonts/*"
   [headers.values]

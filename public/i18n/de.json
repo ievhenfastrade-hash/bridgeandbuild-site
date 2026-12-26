@@ -41,7 +41,8 @@
     "trust1": "Raum Zürich · Partnerbüro in Kopenhagen",
     "trust2": "Team vor Ort in der Ukraine",
     "trust3": "DE / EN / UA / RU",
-    "graphicAlt": "Grafik: Zürich und Kopenhagen, verbunden mit Partnern in Lwiw und Kyjiw"
+    "graphicAlt": "Grafik: Zürich und Kopenhagen, verbunden mit Partnern in Lwiw und Kyjiw",
+    "sceneAlt": "Computergenerierte Szene bei Sonnenuntergang: Lastwagen mit Bagger, Transformator und Kranteilen sowie ein Güterzug überqueren eine Flussbrücke. Dahinter wächst ein Wohnhochhaus Stockwerk um Stockwerk."
   },
   "map": {
     "title": "Karte der Ukraine mit den hervorgehobenen Regionen Lwiw, Ternopil, Iwano-Frankiwsk und Tscherniwzi; Kyjiw ist als Partnernetzwerk markiert",
@@ -62,7 +63,8 @@
     "p2t": "Die Nachfrage hat sich nach Westen verlagert",
     "p2": "Menschen und Unternehmen sind innerhalb des Landes umgezogen. Wohnraum, Logistik und Stromversorgung werden dort gebraucht, wo sie heute leben und arbeiten, und lokale Unternehmen bauen dort bereits.",
     "p3t": "Es fehlt der lokale Partner",
-    "p3": "Investoren fehlt selten das Interesse. Es fehlen geprüfte Projekte und ein Partner, der die Entwickler, die Bewilligungen und die Unterlagen kennt. Genau das ist unsere Arbeit."
+    "p3": "Investoren fehlt selten das Interesse. Es fehlen geprüfte Projekte und ein Partner, der die Entwickler, die Bewilligungen und die Unterlagen kennt. Genau das ist unsere Arbeit.",
+    "lead": "Der Wiederaufbau wird auf 588 Milliarden US-Dollar über zehn Jahre geschätzt. Öffentliche Haushalte und Geber decken einen Teil davon. Der Rest hängt von privatem Kapital ab, und privates Kapital braucht einen Partner vor Ort, der die Entwickler, die Genehmigungen und die Unterlagen kennt."
   },
   "focus": {
     "title": "Wo wir arbeiten",
@@ -86,7 +88,8 @@
     "residential": "Modernes Wohngebäude mit Balkonen (Stockfoto)",
     "logistics": "Lagerhalle mit Gabelstapler (Stockfoto)",
     "infrastructure": "Baukräne vor blauem Himmel (Stockfoto)",
-    "founder": "Porträt von Ievhen Bondarew"
+    "founder": "Porträt von Ievhen Bondarew",
+    "irina": "Porträt von Irina Rendbaek"
   },
   "how": {
     "title": "So arbeiten wir",
@@ -99,7 +102,8 @@
     "s3": "Sie lernen die lokalen Teams kennen, besichtigen die Standorte vor Ort oder per Video und führen Ihre Due Diligence mit unserer Unterstützung durch.",
     "s4t": "Strukturierung und Unterzeichnung",
     "s4": "Sie vereinbaren die Struktur und unterzeichnen mit dem lokalen Partner. Wir bleiben Ihr Ansprechpartner vor Ort.",
-    "stay": "<strong>Für Termine in Zürich?</strong> Über unser Projekt <a href=\"https://zurichstay.ch\" target=\"_blank\" rel=\"noopener\">ZurichStay</a> finden Partner und Investoren möblierte Serviced Apartments in Zürich, für Aufenthalte ab einer Woche."
+    "stay": "<strong>Für Termine in Zürich?</strong> Über unser Projekt <a href=\"https://zurichstay.ch\" target=\"_blank\" rel=\"noopener\">ZurichStay</a> finden Partner und Investoren möblierte Serviced Apartments in Zürich, für Aufenthalte ab einer Woche.",
+    "step": "Schritt"
   },
   "risk": {
     "title": "Wir sprechen zuerst über Risiken.",
@@ -113,7 +117,8 @@
     "b3t": "Due Diligence und Recht",
     "b3": "Partnerkanzleien führen die rechtlichen Prüfungen vor Ort durch. Bewilligungen, Landrechte und Gegenparteien werden verifiziert, Projektstrukturen sind transparent, und Verträge werden nach vereinbartem Recht abgeschlossen.",
     "graphicAlt": "Grafik: Ein Solarfeld speist einen Transformator, der ins Netz einspeist. Der Transformator ist der kritische Einzelpunkt und hat drei Schutzebenen.",
-    "graphicCaption": "Module sind modular: Beschädigte Einheiten werden ersetzt, während die Anlage weiter Strom erzeugt. Der Transformator ist der kritische Einzelpunkt und wird deshalb dreifach geschützt: passive Schutzbauten, modulare oder verteilte Umspannwerke und ein Ersatztransformator mit schnellem Austausch."
+    "graphicCaption": "Module sind modular: Beschädigte Einheiten werden ersetzt, während die Anlage weiter Strom erzeugt. Der Transformator ist der kritische Einzelpunkt und wird deshalb dreifach geschützt: passive Schutzbauten, modulare oder verteilte Umspannwerke und ein Ersatztransformator mit schnellem Austausch.",
+    "try": "Ein Beispiel, der Solarpark: Wählen Sie, was ausfällt, und sehen Sie, was noch im Netz ankommt."
   },
   "pipe": {
     "title": "Projektpipeline",
@@ -147,7 +152,13 @@
     "p2": "Über acht Jahre war er im internationalen Handel mit der EU, der Türkei und dem Nahen Osten tätig, rund fünf Jahre im Bankwesen in den Bereichen Kreditvergabe und Wirtschaftssicherheit. Seit 2022 lebt er in der Schweiz.",
     "langs": "Deutsch, Englisch, Ukrainisch, Russisch",
     "langsLabel": "Sprachen",
-    "linkedin": "LinkedIn-Profil ansehen"
+    "linkedin": "LinkedIn-Profil ansehen",
+    "title2": "Zwei Gründer, zwei Städte",
+    "role2": "Mitgründer, Raum Zürich",
+    "irinaName": "Irina Rendbaek",
+    "irinaRole": "Mitgründerin, Kopenhagen",
+    "irinaP1": "Verantwortet die Finanzen bei Bridge & Build. Erfahrung in Executive Operations und im internationalen Stakeholder-Management in einem globalen Unternehmen; Finanzstudium (HD) an der Copenhagen Business School.",
+    "irinaP2": "Ihre Ansprechpartnerin in Dänemark."
   },
   "contact": {
     "title": "Sprechen wir miteinander",
@@ -234,7 +245,8 @@
     "disclaimerText": "Bridge & Build erbringt Vermittlungs- und Projektentwicklungsleistungen. Diese Website ist kein Angebot von Finanzinstrumenten und keine Anlageberatung. Details im Disclaimer.",
     "copyright": "© 2026 Bridge & Build",
     "mapCredit": "Karte: MapSVG, CC BY 4.0, bearbeitet",
-    "credits": "Bildnachweise"
+    "credits": "Bildnachweise",
+    "scene": "Die Eingangsszene ist computergeneriert und zeigt kein reales Projekt."
   },
   "cookie": {
     "title": "Cookies",
@@ -274,7 +286,8 @@
       "creditsMap": "Karte der Ukraine: MapSVG (mapsvg.com), lizenziert unter CC BY 4.0, bearbeitet (Farben, Beschriftung, Markierungen).",
       "creditsStock": "Stockfotos, verwendet unter der Unsplash-Lizenz:",
       "creditsEvent": "Veranstaltungsfoto: U-Nation Capital Summit, Warschau, November 2026. Foto: U-Nation.",
-      "creditsOwn": "Logo, Icons und Grafiken: Bridge & Build."
+      "creditsOwn": "Logo, Icons und Grafiken: Bridge & Build.",
+      "creditsScene": "Eingangsszene: computergeneriert von Bridge & Build. Sie zeigt kein reales Projekt."
     },
     "privacy": {
       "h1": "Datenschutzerklärung",
@@ -303,5 +316,33 @@
     "joinTitle": "Partner werden",
     "joinText": "Für Projektentwickler, Bauunternehmen und EPC-Auftragnehmer in der Westukraine in den Bereichen Energie, Wohnungsbau oder Logistik. Erzählen Sie uns von Ihrem Unternehmen und Ihren Projekten.",
     "joinCta": "Als Partner bewerben"
+  },
+  "chart": {
+    "t1": "Jede Schätzung fiel höher aus",
+    "s1": "Wiederaufbaubedarf über zehn Jahre, Mrd. US-Dollar",
+    "t2": "Energie und Wohnen gehören zu den drei grössten Posten",
+    "s2": "Grösste Sektoren, Mrd. US-Dollar. Hervorgehoben: unser aktueller Fokus",
+    "transport": "Verkehr",
+    "energy": "Energie",
+    "housing": "Wohnen",
+    "commerce": "Handel, Industrie",
+    "agri": "Landwirtschaft",
+    "source": "Gerundet. Quelle: <a href=\"https://www.worldbank.org/en/news/press-release/2026/02/23/updated-ukraine-recovery-and-reconstruction-needs-assessment-released\" target=\"_blank\" rel=\"noopener\">Rapid Damage and Needs Assessments 1 bis 5</a>, Weltbank, EU, UNO und Regierung der Ukraine."
+  },
+  "where": {
+    "title": "Zuerst die Westukraine",
+    "lead": "In den hervorgehobenen Regionen arbeiten wir heute: Lwiw, Ternopil, Iwano-Frankiwsk und Tscherniwzi. In Kyjiw haben wir Partner vor Ort."
+  },
+  "plant": {
+    "group": "Was fällt aus",
+    "ok": "Alles läuft",
+    "pv": "Module getroffen",
+    "tr": "Transformator getroffen",
+    "sp": "Ersatztransformator bereit",
+    "sayOk": "Die Module erzeugen Strom, der Transformator hebt die Spannung an, das Netz nimmt den Strom auf.",
+    "sayPv": "Acht Blöcke sind ausgefallen. Die übrigen erzeugen weiter Strom, während sie nacheinander ersetzt werden.",
+    "sayTr": "Alle Module sind intakt, aber kein Strom verlässt die Anlage. Ein einziges Gerät legt das ganze Kraftwerk still.",
+    "saySp": "Ein Ersatzgerät steht bereit und die Unterstation ist modular, daher läuft die Anlage nach dem Austausch wieder.",
+    "note": "Vereinfachtes Modell mit 48 Modulblöcken, keine reale Anlage."
   }
 }

@@ -17,9 +17,45 @@
       "logoSquare": "img/partners/bidlegals-logo-square.png",
       "logoWidth": 400,
       "logoHeight": 272,
-      "role": { "en": "", "de": "", "uk": "", "_todo": "TODO: role badge text from Ievhen" },
-      "region": { "en": "", "de": "", "uk": "", "_todo": "TODO: region text from Ievhen" },
-      "description": { "en": "", "de": "", "uk": "", "_todo": "TODO: description from Ievhen" }
+      "role": {
+        "en": "Financing and tenders",
+        "de": "Finanzierung und Ausschreibungen",
+        "uk": "Фінансування і тендери"
+      },
+      "region": {
+        "en": "Warsaw",
+        "de": "Warschau",
+        "uk": "Варшава"
+      },
+      "description": {
+        "en": "Finds financing, prepares EU funding applications and runs tenders for infrastructure, energy and construction projects in Ukraine.",
+        "de": "Findet Finanzierungen, bereitet EU-Förderanträge vor und führt Ausschreibungen für Infrastruktur-, Energie- und Bauprojekte in der Ukraine durch.",
+        "uk": "Знаходить фінансування, готує заявки на кошти ЄС і проводить тендери для інфраструктурних, енергетичних та будівельних проєктів в Україні."
+      }
+    },
+    {
+      "slug": "synergy-universe",
+      "name": "Synergy Universe",
+      "url": "https://www.synergy-universe.global/en",
+      "live": true,
+      "logoOnLight": "img/partners/synergy-universe.png",
+      "logoWidth": 720,
+      "logoHeight": 406,
+      "role": {
+        "en": "Grants and fundraising",
+        "de": "Fördermittel und Fundraising",
+        "uk": "Гранти і фандрейзинг"
+      },
+      "region": {
+        "en": "Kyiv",
+        "de": "Kyjiw",
+        "uk": "Київ"
+      },
+      "description": {
+        "en": "Helps businesses, communities and non-profits obtain grants and build their own grant-raising systems.",
+        "de": "Hilft Unternehmen, Gemeinden und gemeinnützigen Organisationen, Fördermittel zu erhalten und eigene Fördermittel-Prozesse aufzubauen.",
+        "uk": "Допомагає бізнесу, громадам і неприбутковим організаціям отримувати гранти та будувати власні системи залучення грантів."
+      }
     }
   ]
 }

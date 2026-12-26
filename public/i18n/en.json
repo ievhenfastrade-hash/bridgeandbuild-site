@@ -41,7 +41,8 @@
     "trust1": "Zurich area · partner office in Copenhagen",
     "trust2": "Team on the ground in Ukraine",
     "trust3": "DE / EN / UA / RU",
-    "graphicAlt": "Diagram: Zurich and Copenhagen connected with partners in Lviv and Kyiv"
+    "graphicAlt": "Diagram: Zurich and Copenhagen connected with partners in Lviv and Kyiv",
+    "sceneAlt": "Computer-generated scene at sunset: lorries with an excavator, a transformer and crane sections and a freight train cross a river bridge. Behind it a residential tower grows floor by floor."
   },
   "map": {
     "title": "Map of Ukraine with the Lviv, Ternopil, Ivano-Frankivsk and Chernivtsi regions highlighted and Kyiv marked as partner network",
@@ -62,7 +63,8 @@
     "p2t": "Demand has moved west",
     "p2": "People and businesses have relocated inside the country. Housing, logistics and power supply are needed where they live and work now, and local companies are already building there.",
     "p3t": "The missing piece is a local counterpart",
-    "p3": "Investors rarely lack interest. They lack checked projects and a partner who knows the developers, the permits and the paperwork. That is the work we do."
+    "p3": "Investors rarely lack interest. They lack checked projects and a partner who knows the developers, the permits and the paperwork. That is the work we do.",
+    "lead": "Recovery is estimated at US$588 billion over ten years. Public budgets and donors cover part of it. The rest depends on private capital, and private capital needs a local counterpart who knows the developers, the permits and the paperwork."
   },
   "focus": {
     "title": "Where we work",
@@ -86,7 +88,8 @@
     "residential": "Modern apartment building with balconies (stock photo)",
     "logistics": "Warehouse with a forklift (stock photo)",
     "infrastructure": "Construction cranes against a blue sky (stock photo)",
-    "founder": "Portrait of Ievhen Bondarew"
+    "founder": "Portrait of Ievhen Bondarew",
+    "irina": "Portrait of Irina Rendbaek"
   },
   "how": {
     "title": "How it works",
@@ -99,7 +102,8 @@
     "s3": "You meet the local teams, visit sites in person or by video, and run your due diligence with our support.",
     "s4t": "Structuring and signing",
     "s4": "You agree the structure and sign with the local partner. We stay on as your local point of contact.",
-    "stay": "<strong>Coming to Zurich for meetings?</strong> Through our project <a href=\"https://zurichstay.ch\" target=\"_blank\" rel=\"noopener\">ZurichStay</a> we help partners and investors find furnished serviced apartments in Zurich, for stays from one week."
+    "stay": "<strong>Coming to Zurich for meetings?</strong> Through our project <a href=\"https://zurichstay.ch\" target=\"_blank\" rel=\"noopener\">ZurichStay</a> we help partners and investors find furnished serviced apartments in Zurich, for stays from one week.",
+    "step": "Step"
   },
   "risk": {
     "title": "We talk about risk first.",
@@ -113,7 +117,8 @@
     "b3t": "Due diligence and legal",
     "b3": "Partner law firms carry out local legal checks. Permits, land rights and counterparties are verified, project structures are transparent, and contracts are signed under agreed jurisdictions.",
     "graphicAlt": "Diagram: a solar field feeds a transformer, which feeds the grid. The transformer is the single point of failure and has three layers of protection.",
-    "graphicCaption": "Panels are modular: damaged units are replaced while the plant keeps generating. The transformer is the single point of failure, so it is protected in three ways: passive protection structures, modular or distributed substations, and a spare transformer with fast replacement."
+    "graphicCaption": "Panels are modular: damaged units are replaced while the plant keeps generating. The transformer is the single point of failure, so it is protected in three ways: passive protection structures, modular or distributed substations, and a spare transformer with fast replacement.",
+    "try": "Take a solar park: choose what fails and see what still reaches the grid."
   },
   "pipe": {
     "title": "Project pipeline",
@@ -147,7 +152,13 @@
     "p2": "He spent over eight years in international trade with the EU, Turkey and the Middle East, and about five years in banking, in lending and economic security. He has been based in Switzerland since 2022.",
     "langs": "German, English, Ukrainian, Russian",
     "langsLabel": "Languages",
-    "linkedin": "View LinkedIn profile"
+    "linkedin": "View LinkedIn profile",
+    "title2": "Two founders, two cities",
+    "role2": "Co-founder, Zurich area",
+    "irinaName": "Irina Rendbaek",
+    "irinaRole": "Co-founder, Copenhagen",
+    "irinaP1": "Responsible for finance at Bridge & Build. Background in executive operations and international stakeholder management in a global company; finance studies (HD) at Copenhagen Business School.",
+    "irinaP2": "Your contact in Denmark."
   },
   "contact": {
     "title": "Start a conversation",
@@ -234,7 +245,8 @@
     "disclaimerText": "Bridge & Build provides introductions and project development services. This website is not an offer of financial instruments and does not constitute investment advice. See the Disclaimer for details.",
     "copyright": "© 2026 Bridge & Build",
     "mapCredit": "Map: MapSVG, CC BY 4.0, modified",
-    "credits": "Image credits"
+    "credits": "Image credits",
+    "scene": "The opening scene is computer-generated and does not show a real project."
   },
   "cookie": {
     "title": "Cookies",
@@ -274,7 +286,8 @@
       "creditsMap": "Map of Ukraine: MapSVG (mapsvg.com), licensed under CC BY 4.0, modified (colours, labels, markers).",
       "creditsStock": "Stock photos, used under the Unsplash License:",
       "creditsEvent": "Event photo: U-Nation Capital Summit, Warsaw, November 2026. Photo: U-Nation.",
-      "creditsOwn": "Logo, icons and diagrams: Bridge & Build."
+      "creditsOwn": "Logo, icons and diagrams: Bridge & Build.",
+      "creditsScene": "Opening scene: computer-generated by Bridge & Build. It does not show a real project."
     },
     "privacy": {
       "h1": "Privacy Policy",
@@ -303,5 +316,33 @@
     "joinTitle": "Become a partner",
     "joinText": "For developers, construction companies and EPC contractors in Western Ukraine working in energy, housing or logistics. Tell us about your company and projects.",
     "joinCta": "Apply as a partner"
+  },
+  "chart": {
+    "t1": "Every assessment has come in higher",
+    "s1": "Ten-year recovery needs, US$ billion",
+    "t2": "Energy and housing are two of the three largest needs",
+    "s2": "Largest sectors, US$ billion. Highlighted: our current focus",
+    "transport": "Transport",
+    "energy": "Energy",
+    "housing": "Housing",
+    "commerce": "Commerce, industry",
+    "agri": "Agriculture",
+    "source": "Rounded. Source: <a href=\"https://www.worldbank.org/en/news/press-release/2026/02/23/updated-ukraine-recovery-and-reconstruction-needs-assessment-released\" target=\"_blank\" rel=\"noopener\">Rapid Damage and Needs Assessments 1 to 5</a>, World Bank, EU, UN and the Government of Ukraine."
+  },
+  "where": {
+    "title": "Western Ukraine first",
+    "lead": "The raised regions are where we work now: Lviv, Ternopil, Ivano-Frankivsk and Chernivtsi. In Kyiv we have partners on the ground."
+  },
+  "plant": {
+    "group": "What fails",
+    "ok": "Everything works",
+    "pv": "Panels are hit",
+    "tr": "Transformer is hit",
+    "sp": "Spare transformer ready",
+    "sayOk": "Panels generate, the transformer lifts the voltage, the grid takes the power.",
+    "sayPv": "Eight blocks are down. The rest keeps generating while they are replaced one by one.",
+    "sayTr": "All panels are intact, but nothing leaves the site. One machine stops the whole plant.",
+    "saySp": "A spare is on site and the substation is modular, so the plant can come back once the unit is swapped.",
+    "note": "Simplified model with 48 panel blocks, not a real plant."
   }
 }

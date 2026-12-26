@@ -9,13 +9,6 @@
 [build.environment]
   NODE_VERSION = "22"
 
-# --- Redesign preview ---
-# Deploy Previews (pull requests) show the new design from preview/ so that it can be reviewed
-# before it replaces the live pages. Production still builds and publishes public/.
-[context.deploy-preview]
-  publish = "preview"
-  command = "echo 'redesign preview: static files, no build'"
-
 # --- Domain redirects (active once the domains are connected) ---
 [[redirects]]
   from = "https://bridgeandbuild.ch/*"

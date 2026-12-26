@@ -13,8 +13,12 @@ function near(i){for(let d=0;d<img.length;d++){if(img[i-d])return i-d;if(img[i+d
 function tick(){requestAnimationFrame(tick);const g=prog();pos+=(g-pos)*(still?1:.5);if(Math.abs(g-pos)<.0005)pos=g;
   const i=near(Math.round(pos*(SETS[kind]-1)));if(i<0||i===shown)return;const m=img[i];if(c.width!==m.naturalWidth||c.height!==m.naturalHeight){c.width=m.naturalWidth;c.height=m.naturalHeight}x.drawImage(m,0,0);shown=i}
 load();addEventListener('resize',load);tick();window.__ready=()=>img.filter(Boolean).length;window.__shown=()=>shown;
+// The map and three.js load only when the visitor gets near the map.
+const mapBox=$('#map');let mapStarted=false;
+async function startMap(){if(mapStarted)return;mapStarted=true;
 try{const {createMap}=await import('./map.js'),mb=$('#map'),m=document.createElement('canvas');mb.append(m);
   const M=await createMap(m,{hi:'#e8703f',hiSide:'#a8431f',mid:'#f9cc9f',midSide:'#c08e62',lo:'#2c5c51',loSide:'#1a4038',edge:'#0f2f2a'},{still});
   const off={lviv:[-.5,-2.6],ternopil:[.1,-2.4],'ivano-frankivsk':[-1,.4],chernivtsi:[-.1,1.5],kyiv:[-.5,-1.7]},lab=[...mb.querySelectorAll('span[data-k]')].map(s=>[s.dataset.k,s,...off[s.dataset.k]]);
   M.onDraw=()=>{const W=mb.clientWidth;for(const[k,s,ox,oy]of lab){const[px,py]=M.place(k);s.style.transform=`translate(${Math.max(4,Math.min(W-s.offsetWidth-4,px+ox*s.offsetWidth))}px,${py+oy*s.offsetHeight}px)`}};M.redraw();
-  new IntersectionObserver(e=>M.visible(e[0].isIntersecting)).observe(mb);addEventListener('resize',()=>M.redraw());new MutationObserver(()=>M.redraw()).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});window.__map=M}catch(e){console.error(e)}
+  new IntersectionObserver(e=>M.visible(e[0].isIntersecting)).observe(mb);addEventListener('resize',()=>M.redraw());new MutationObserver(()=>M.redraw()).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});window.__map=M}catch(e){console.error(e)}}
+if('IntersectionObserver' in window){const io=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){io.disconnect();startMap()}},{rootMargin:'1500px 0px'});io.observe(mapBox)}else startMap();

@@ -188,3 +188,7 @@ fieldset{border:0}.checks{display:flex;flex-wrap:wrap;gap:6px 22px}.checks legen
 .legal h1{font-size:clamp(2rem,4vw,3rem);max-width:none;margin:18px 0 28px}
 .legal h2{font:600 1.25rem/1.3 var(--body);margin:34px 0 8px}.legal h3{font-size:1.05rem;margin:22px 0 6px}
 .legal p,.legal li{color:var(--dim);margin-top:10px}.legal ul,.legal ol{padding-left:1.3em}.legal-meta{font-size:.95rem}.legal a{color:var(--ink)}
+
+/* back to top */
+.to-top{position:fixed;z-index:15;right:16px;bottom:16px;width:52px;height:52px;display:grid;place-items:center;background:var(--acc);color:var(--accink);border:2px solid var(--accink);border-radius:0;cursor:pointer;box-shadow:0 6px 24px #0005}
+.to-top:hover{background:#c04a24}

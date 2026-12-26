@@ -1,0 +1,75 @@
+<!-- Hidden on 26 Dec 2026 (placeholders only). Not built. To bring back: paste the section before PARTNERS and the field into the investor form in src/pages/index.html, and the nav item into src/partials/header.html. -->
+  <!-- ============ PROJECT PIPELINE ============ -->
+  <!-- TODO future: individual project pages with gated data room. No PDFs or downloads on this page. -->
+  <section class="section" id="projects">
+    <div class="wrap rail">
+      <header class="rail-head">
+        <h2 class="section-title" data-i18n="pipe.title"></h2>
+        <p class="section-intro" data-i18n="pipe.intro"></p>
+      </header>
+      <div class="rail-body">
+        <div class="pipe-grid">
+          <article class="pipe-card reveal">
+            <header class="pipe-top"><!-- @icon solar-storage --><span class="pipe-ref"><span data-i18n="pipe.ref"></span> [A]</span></header>
+            <h3 data-i18n="pipe.p1t"></h3>
+            <dl class="pipe-facts">
+              <div><dt data-i18n="pipe.region"></dt><dd data-i18n="pipe.p1region"></dd></div>
+              <div><dt data-i18n="pipe.size"></dt><dd data-i18n="pipe.p1size"></dd></div>
+              <div><dt data-i18n="pipe.stage"></dt><dd data-i18n="pipe.stageValue"></dd></div>
+              <div><dt data-i18n="pipe.status"></dt><dd><span class="status status-prep" data-i18n="focus.c1status"></span></dd></div>
+            </dl>
+            <a class="btn btn-outline btn-small" href="#contact" data-open-tab="investor" data-project="A" data-i18n="pipe.cta"></a>
+          </article>
+          <article class="pipe-card reveal">
+            <header class="pipe-top"><!-- @icon residential --><span class="pipe-ref"><span data-i18n="pipe.ref"></span> [B]</span></header>
+            <h3 data-i18n="pipe.p2t"></h3>
+            <dl class="pipe-facts">
+              <div><dt data-i18n="pipe.region"></dt><dd data-i18n="pipe.p2region"></dd></div>
+              <div><dt data-i18n="pipe.size"></dt><dd data-i18n="pipe.p2size"></dd></div>
+              <div><dt data-i18n="pipe.stage"></dt><dd data-i18n="pipe.stageValue"></dd></div>
+              <div><dt data-i18n="pipe.status"></dt><dd><span class="status status-active" data-i18n="focus.c2status"></span></dd></div>
+            </dl>
+            <a class="btn btn-outline btn-small" href="#contact" data-open-tab="investor" data-project="B" data-i18n="pipe.cta"></a>
+          </article>
+          <article class="pipe-card reveal">
+            <header class="pipe-top"><!-- @icon logistics --><span class="pipe-ref"><span data-i18n="pipe.ref"></span> [C]</span></header>
+            <h3 data-i18n="pipe.p3t"></h3>
+            <dl class="pipe-facts">
+              <div><dt data-i18n="pipe.region"></dt><dd data-i18n="pipe.p3region"></dd></div>
+              <div><dt data-i18n="pipe.size"></dt><dd data-i18n="pipe.p3size"></dd></div>
+              <div><dt data-i18n="pipe.stage"></dt><dd data-i18n="pipe.stageValue"></dd></div>
+              <div><dt data-i18n="pipe.status"></dt><dd><span class="status status-open" data-i18n="focus.c3status"></span></dd></div>
+            </dl>
+            <a class="btn btn-outline btn-small" href="#contact" data-open-tab="investor" data-project="C" data-i18n="pipe.cta"></a>
+          </article>
+          <article class="pipe-card reveal">
+            <header class="pipe-top"><!-- @icon residential --><span class="pipe-ref"><span data-i18n="pipe.ref"></span> [D]</span></header>
+            <h3 data-i18n="pipe.p4t"></h3>
+            <dl class="pipe-facts">
+              <div><dt data-i18n="pipe.region"></dt><dd data-i18n="pipe.p4region"></dd></div>
+              <div><dt data-i18n="pipe.size"></dt><dd data-i18n="pipe.p4size"></dd></div>
+              <div><dt data-i18n="pipe.stage"></dt><dd data-i18n="pipe.stageValue"></dd></div>
+              <div><dt data-i18n="pipe.status"></dt><dd><span class="status status-active" data-i18n="focus.c2status"></span></dd></div>
+            </dl>
+            <a class="btn btn-outline btn-small" href="#contact" data-open-tab="investor" data-project="D" data-i18n="pipe.cta"></a>
+          </article>
+        </div>
+        <p class="pipe-note" data-i18n="pipe.note"></p>
+      </div>
+    </div>
+  </section>
+
+
+<!-- form field -->
+              <div class="field field-wide"><label for="i-project" data-i18n="form.project"></label>
+                <select id="i-project" name="project" data-project-select>
+                  <option value="" data-i18n="form.projectNone"></option>
+                  <option value="A" data-proj-key="pipe.p1t">{{t:pipe.ref}} [A]: {{t:pipe.p1t}}</option>
+                  <option value="B" data-proj-key="pipe.p2t">{{t:pipe.ref}} [B]: {{t:pipe.p2t}}</option>
+                  <option value="C" data-proj-key="pipe.p3t">{{t:pipe.ref}} [C]: {{t:pipe.p3t}}</option>
+                  <option value="D" data-proj-key="pipe.p4t">{{t:pipe.ref}} [D]: {{t:pipe.p4t}}</option>
+                </select>
+              </div>
+
+<!-- nav item -->
+        <li><a href="{{home}}#projects" data-i18n="nav.projects"></a></li>

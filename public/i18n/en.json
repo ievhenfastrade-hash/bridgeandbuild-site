@@ -90,7 +90,7 @@
     "logistics": "Warehouse with a forklift (stock photo)",
     "infrastructure": "Construction cranes against a blue sky (stock photo)",
     "founder": "Portrait of Ievhen Bondarew",
-    "irina": "Portrait of Irina Rendbaek"
+    "irina": "Portrait of Irina Rendbæk"
   },
   "how": {
     "title": "How it works",
@@ -156,10 +156,12 @@
     "linkedin": "View LinkedIn profile",
     "title2": "Two founders, two cities",
     "role2": "Co-founder, Zurich area",
-    "irinaName": "Irina Rendbaek",
+    "irinaName": "Irina Rendbæk",
     "irinaRole": "Co-founder, Copenhagen",
-    "irinaP1": "Responsible for finance at Bridge & Build. Background in executive operations and international stakeholder management in a global company; finance studies (HD) at Copenhagen Business School.",
-    "irinaP2": "Your contact in Denmark."
+    "irinaP1": "More than 15 years in entrepreneurship, multinational corporate operations, financial governance and stakeholder management across European and international markets. She founded and developed a trading company in Ukraine with international suppliers, and worked with senior leadership in multinational corporations, including The Coca-Cola Company and Zenvo Automotive.",
+    "irinaP2": "Master's degree in German and Greek Philology; coursework in Business Administration, Accounting and Financial Management at Copenhagen Business School.",
+    "irinaLangs": "Ukrainian, Russian, English, Danish, German, Greek",
+    "irinaP3": "At Bridge & Build she works on commercial ties between Ukraine and European markets and on cross-border investment cooperation. Your contact in Denmark."
   },
   "contact": {
     "title": "Start a conversation",
